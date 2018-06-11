@@ -25,6 +25,7 @@ beschrijving. Hierin wordt onder andere de happy flow van de use case beschreven
 Activiteitendiagrammen: Het hoofdstuk activiteitendiagrammen bevat de algemene activiteitendiagram
 wat weergeeft hoe en op welke volgorde de applicatie beslissingen neemt. Daarnaast is er een
 activiteitendiagram voor elke use case.
+
 Het grafisch ontwerp: In het grafisch ontwerp wordt er een beeld gecreëerd van hoe de applicatie er
 uiteindelijk uit gaat zien. Het voordeel hiervan is dat je dit als ondersteuning kan gebruiken om het use
 case diagram te kunnen maken.
