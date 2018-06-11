@@ -2,6 +2,7 @@
 ## Inleiding
 Om de structuur van de Splendor MVC RMI applicatie beter te begrijpen, volgt hier een beknopte beschrijving van de gebruikte technieken en de gewenste splitsing van verantwoordelijkheden die ten grondslag liggen aan de applicatie.
 
+
 ## MVC
 De Splendor applicatie gebruikt, zoals verplicht,  om de verantwoordelijkheden te scheiden. Als basis wordt grotendeels de MVC variant aangehouden [zoals beschreven door John Munsch (Feb 17, 2009) op StackOverflow.](https://stackoverflow.com/questions/555283/how-can-you-organize-the-code-for-a-game-to-fit-the-mvc-pattern)
 De volledige beschrijving door John Munsch is hieronder te vinden.
@@ -26,6 +27,8 @@ John Munsch's beschrijving van MVC:
 
 >Then if 60 seconds passing resulted in some repairs happening for the player's base, the base could effect the repairs and immediately notify any Observers attached to it that the base has updated. The View could be attached as an Observer and note that it needs to re-display the base because its state has changed. The notification itself might have included enough information to update the View or it might have to turn around and consult the model in order to update, but the result will be the same.
 
+***
+
 ### Klassen Hiërarchie
 De Splendor applicatie is opgebouwd uit verschillende lagen. _Models, views, controllers, services en utilities_. Er zijn relatief weinig controllers, services en utilities, Er bestaan echter wel veel verschillende models en views.
 Deze models en views zijn hiërarchisch opgebouwd. 
@@ -44,6 +47,8 @@ Wanneer een view zich registreert als observer, zal de model via het observer pa
 
 Dus wanneer een view wordt opgebouwd, __moet deze nog geen informatie van het model renderen. Dit gebeurt pas bij het updaten van de view na de eerste _modelChanged()___.
 
+***
+
 ## RMI
 De Splendor applicatie gebruikt Java Remote Method Invocation (RMI) voor netwerktoegang, zoals verplicht. Hier volgt een gedetailleerde beschrijving van RMI en daarna een paar aandachtspunten van RMI gebruik binnen onze applicatie.
 
@@ -59,7 +64,7 @@ Zodra de LobbyImpl skeleton gelinked is aan de registry met als unieke string "L
 Om te verbinden met een lobby moet een gebruiker een naam en een host IP invullen. Het IP wordt dan gebruikt om de host te benaderen, waarna er wordt gevraagd om zijn RMI registry, dit alles via _LocateRegistry.getRegistry(hostIP)_.
 Indien er een RMI registry draaiend is op de host, zal deze toegankelijk worden voor de gebruiker (vanaf nu client genoemd).
 
-De client vraagt via _registry.lookup("Lobby")_ aan de server RMI registry om de skeleton van LobbyImpl. Dit geeft echter een __Lobby__ proxy terug aan de client. Een proxy representeert een object maar op een andere wijze. In dit geval representeert de Lobby proxy de LobbyImpl op de server. __Elke functie die wordt aangeroepen op de Lobby proxy zal worden doorgestuurd naar de LobbyImpl op de server.__
+De client vraagt via _registry.lookup("Lobby")_ aan de server RMI registry om de skeleton van LobbyImpl. Dit geeft echter een __Lobby__ proxy terug aan de client. Een proxy representeert een object maar op een andere wijze. In dit geval representeert de Lobby proxy de LobbyImpl op de server. __Elke functie die wordt aangeroepen op de Lobby proxy zal worden doorgestuurd (als network request) naar de LobbyImpl op de server.__
 
 Nadat de client een Lobby proxy heeft ontvangen van de host, zal hij deze gebruiken om lokaal een LobbyController en een LobbyView aan te maken. Daarna zal hij zijn ingevulde naam en de gemaakte LobbyView_(LobbyObserver)_ meegeven aan lobbyController.connectPlayer. Deze roept een createPlayer() methode op de server's LobbyImpl aan die de naam en LobbyObserver aan elkaar koppelt en opslaat.
 
