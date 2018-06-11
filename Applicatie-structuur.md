@@ -64,7 +64,7 @@ Zodra de LobbyImpl skeleton gelinked is aan de registry met als unieke string "L
 Om te verbinden met een lobby moet een gebruiker een naam en een host IP invullen. Het IP wordt dan gebruikt om de host te benaderen, waarna er wordt gevraagd om zijn RMI registry, dit alles via _LocateRegistry.getRegistry(hostIP)_.
 Indien er een RMI registry draaiend is op de host, zal deze toegankelijk worden voor de gebruiker (vanaf nu client genoemd).
 
-De client vraagt via _registry.lookup("Lobby")_ aan de server RMI registry om de skeleton van LobbyImpl. Dit geeft echter een __Lobby__ proxy terug aan de client. Een proxy representeert een object maar op een andere wijze. In dit geval representeert de Lobby proxy de LobbyImpl op de server. __Elke functie die wordt aangeroepen op de Lobby proxy zal worden doorgestuurd (als network request) naar de LobbyImpl op de server.__
+De client vraagt via _registry.lookup("Lobby")_ aan de server RMI registry om de skeleton van LobbyImpl. Dit geeft echter een __Lobby__ proxy terug aan de client. Een proxy representeert een object maar op een andere wijze. In dit geval representeert de Lobby proxy de LobbyImpl op de server. __Elke functie die wordt aangeroepen op de Lobby proxy zal worden doorgestuurd naar de LobbyImpl op de server (als apart network request).__
 
 Nadat de client een Lobby proxy heeft ontvangen van de host, zal hij deze gebruiken om lokaal een LobbyController en een LobbyView aan te maken. Daarna zal hij zijn ingevulde naam en de gemaakte LobbyView_(LobbyObserver)_ meegeven aan lobbyController.connectPlayer. Deze roept een createPlayer() methode op de server's LobbyImpl aan die de naam en LobbyObserver aan elkaar koppelt en opslaat.
 
