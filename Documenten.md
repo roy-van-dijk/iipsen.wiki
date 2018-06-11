@@ -22,6 +22,7 @@ Use Case diagrammen: In de use case diagrammen worden de requirements verder uit
 diagrammen worden verder uitgewerkt in de use case beschrijvingen
 Use Case beschrijvingen: In de use case beschrijvingen wordt elk use case diagram voorzien van een
 beschrijving. Hierin wordt onder andere de happy flow van de use case beschreven.
+
 Activiteitendiagrammen: Het hoofdstuk activiteitendiagrammen bevat de algemene activiteitendiagram
 wat weergeeft hoe en op welke volgorde de applicatie beslissingen neemt. Daarnaast is er een
 activiteitendiagram voor elke use case.
