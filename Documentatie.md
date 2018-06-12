@@ -1,4 +1,4 @@
-## [Plan van aanpak](https://drive.google.com/file/d/1rESoKzEHjw9UOb7nmyHrVgNW5SldgeQo/view?usp=sharing)
+## [Plan van aanpak](https://drive.google.com/file/d/1MamHnVzcy0r40lVmU75O2i4IzFmfKTff/view?usp=sharing)
 Om bordspellen beschikbaar te stellen voor een groter publiek aan mensen, inclusief mensen met een
 beperking, gaan wij een digitale versie ontwikkelen van het spel Splendor.
 
