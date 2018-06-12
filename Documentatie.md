@@ -52,3 +52,13 @@ Implementatiemodel: In het implementatiemodel worden er zoveel mogelijk function
 klassendiagram getoond.
 Toestandsdiagrammen: In het toestandsdiagram wordt er duidelijk gemaakt welke toestanden er
 mogelijk zijn in de klassen die we hebben gemaakt.
+
+## [Testrapport](https://drive.google.com/open?id=1GnED8l5tL7KT-S8MexWubULWsSEOThED)
+In dit document vindt u informatie van de tests die we uitgevoerd hebben op de applicatie. Daar zijn
+over het algemeen goede resultaten uit gekomen. De resultaten die negatief waren worden beschreven
+in dit document en gaan we in de laatste week zo goed mogelijk oplossen.
+
+We beginnen dit document met de hoofd- en deelvragen die we hebben gesteld aan de applicatie. De
+applicatie is daar redelijk goed uitgekomen. Daarna hebben we gekeken naar de testscenario’s en Unit
+Tests. Er zijn nogal wat discrepanties tussen de tests en de daadwerkelijke applicatie. Deze discrepanties
+zijn we nog van plan op te lossen. Dit wordt verder uitgewerkt in het hoofdstuk Aanbevelingen.
