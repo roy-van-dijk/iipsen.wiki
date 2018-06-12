@@ -1,4 +1,4 @@
-## [Plan van aanpak](https://drive.google.com/file/d/1MamHnVzcy0r40lVmU75O2i4IzFmfKTff/view?usp=sharing)
+## [Plan van aanpak](https://drive.google.com/open?id=1rESoKzEHjw9UOb7nmyHrVgNW5SldgeQo)
 Om bordspellen beschikbaar te stellen voor een groter publiek aan mensen, inclusief mensen met een
 beperking, gaan wij een digitale versie ontwikkelen van het spel Splendor.
 
@@ -11,7 +11,7 @@ raadplegen om de digitale versie zo authentiek mogelijk te laten voelen.
 Als projectgroep zullen we elkaar 5 dagen per week zien om aan het project te werken. Alle verdere
 afspraken rondom het samenwerken staan beschreven in het samenwerkingscontract.
 
-## [Functioneel ontwerp](https://drive.google.com/file/d/1L3fC-y2uj1zomn0DHh40I85Ghs6-Uurw/view?usp=sharing)
+## [Functioneel ontwerp](https://drive.google.com/file/d/1MamHnVzcy0r40lVmU75O2i4IzFmfKTff/view?usp=sharing)
 In dit document vindt u het functioneel ontwerp van het spel Splendor. Hierin kunt u de volgende
 onderdelen van vinden: Requirements, Use case diagrammen, Use case beschrijvingen,
 activiteitendiagrammen, het grafisch ontwerp, het domeinmodel en de test scenario’s.
