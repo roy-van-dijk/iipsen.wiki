@@ -62,3 +62,17 @@ We beginnen dit document met de hoofd- en deelvragen die we hebben gesteld aan d
 applicatie is daar redelijk goed uitgekomen. Daarna hebben we gekeken naar de testscenario’s en Unit
 Tests. Er zijn nogal wat discrepanties tussen de tests en de daadwerkelijke applicatie. Deze discrepanties
 zijn we nog van plan op te lossen. Dit wordt verder uitgewerkt in het hoofdstuk Aanbevelingen.
+
+## [Reflectieverslag](https://drive.google.com/file/d/15L7dOrZNhrVDKqhrlaaG9LliFyDvYVAD/view?usp=sharing)
+
+In dit reflectieverslag zullen wij als groep terugkijk op elke fase van het project en hoe deze is
+verlopen.
+
+Het eerste gedeelte van het verslag zal door de gehele groep worden geschreven. Hier wordt de
+samenwerking tussen de projectleden besproken en hoe het project in het algemeen is verlopen.
+Ook wordt er besproken hoe de rolverdeling was, hoe de workload was verdeeld en wordt er
+feedback gegeven over het project. Het tweede deel is de individuele feedback. Een projectlid schrijft
+dan zelf hoe hij vind dat hij het project heeft doorlopen. De rest van de projectleden zullen daarop
+hun feedback geven. Na deze feedback te hebben gelezen zal het projectlid nog even kunnen
+reflecteren over wat de rest van de projectleden van zijn functioneren vinden.
+Aan het eind van het verslag is ten slotte nog feedback te vinden naar de opleiding toe.
