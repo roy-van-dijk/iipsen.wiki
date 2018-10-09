@@ -1,4 +1,4 @@
-## [Plan van aanpak](https://drive.google.com/open?id=1rESoKzEHjw9UOb7nmyHrVgNW5SldgeQo)
+## Plan van aanpak
 Om bordspellen beschikbaar te stellen voor een groter publiek aan mensen, inclusief mensen met een
 beperking, gaan wij een digitale versie ontwikkelen van het spel Splendor.
 
@@ -11,7 +11,7 @@ raadplegen om de digitale versie zo authentiek mogelijk te laten voelen.
 Als projectgroep zullen we elkaar 5 dagen per week zien om aan het project te werken. Alle verdere
 afspraken rondom het samenwerken staan beschreven in het samenwerkingscontract.
 
-## [Functioneel ontwerp](https://drive.google.com/file/d/1MamHnVzcy0r40lVmU75O2i4IzFmfKTff/view?usp=sharing)
+## Functioneel ontwerp
 In dit document vindt u het functioneel ontwerp van het spel Splendor. Hierin kunt u de volgende
 onderdelen van vinden: Requirements, Use case diagrammen, Use case beschrijvingen,
 activiteitendiagrammen, het grafisch ontwerp, het domeinmodel en de test scenario’s.
@@ -36,7 +36,7 @@ eruit gaat zien.
 Test scenario’s: Bij de test scenario's worden de use case diagrammen getest op scenario’s. Deze worden
 in een later stadium, wanneer de applicatie ontwikkeld is, daadwerkelijk uitgevoerd.
 
-## [Technisch ontwerp](https://drive.google.com/file/d/1cYD-NcAuDQDwDncLMaa6LNLJ-scEO1VZ/view?usp=sharing)
+## Technisch ontwerp
 In dit document vindt u het technisch ontwerp van het spel Splendor. Hierin kunt u de volgende
 onderdelen van vinden: Domeinmodel, Applicatiemodel, Sequentiediagrammen, Implementatiemodel
 en Toestandsdiagrammen.
@@ -53,7 +53,7 @@ klassendiagram getoond.
 Toestandsdiagrammen: In het toestandsdiagram wordt er duidelijk gemaakt welke toestanden er
 mogelijk zijn in de klassen die we hebben gemaakt.
 
-## [Testrapport](https://drive.google.com/open?id=1GnED8l5tL7KT-S8MexWubULWsSEOThED)
+## Testrapport
 In dit document vindt u informatie van de tests die we uitgevoerd hebben op de applicatie. Daar zijn
 over het algemeen goede resultaten uit gekomen. De resultaten die negatief waren worden beschreven
 in dit document en gaan we in de laatste week zo goed mogelijk oplossen.
@@ -63,8 +63,7 @@ applicatie is daar redelijk goed uitgekomen. Daarna hebben we gekeken naar de te
 Tests. Er zijn nogal wat discrepanties tussen de tests en de daadwerkelijke applicatie. Deze discrepanties
 zijn we nog van plan op te lossen. Dit wordt verder uitgewerkt in het hoofdstuk Aanbevelingen.
 
-## [Reflectieverslag](https://drive.google.com/file/d/15L7dOrZNhrVDKqhrlaaG9LliFyDvYVAD/view?usp=sharing)
-
+## Reflectieverslag
 In dit reflectieverslag zullen wij als groep terugkijk op elke fase van het project en hoe deze is
 verlopen.
 
